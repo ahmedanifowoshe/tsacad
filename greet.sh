@@ -11,4 +11,4 @@ echo "tell me something about you"
 
 read  $you
 
-
+echo "also know that we are updating to git now"
