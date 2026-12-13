@@ -1,0 +1,5 @@
+#!/bin/bash
+for site in google.com;do
+ping -c 5 "$site"
+done
+

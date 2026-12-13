@@ -1,0 +1,37 @@
+#!/bin/bash
+
+hero1="$1"
+hero2="$2"
+hero3=flash
+
+echo "Good Morning $hero1"
+
+sleep 2
+
+echo "Hope you slept well?"
+
+sleep 2
+
+echo "Do not forget to use your drug?" 
+
+sleep 2
+
+echo "Good Morning $hero2"
+
+sleep 2
+
+echo "hope you slept well?"
+
+sleep 2
+
+echo "I heard $hero1 is faster than you, is it true $hero2?"
+
+sleep 2
+
+echo "Eh! who talk that thing?"
+
+sleep 2
+
+read name
+
+echo "Mr $name,You go chop punch oh!"

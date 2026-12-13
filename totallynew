@@ -1,0 +1,9 @@
+#!/bin/bash
+
+echo "Good Morning" $USER
+
+sleep 2
+
+echo "today's date is" $(date)
+
+

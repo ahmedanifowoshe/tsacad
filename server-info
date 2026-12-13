@@ -1,0 +1,28 @@
+#!/bin/bash
+
+echo "--CHECK SYSTEM INFO--"
+
+sleep 1
+
+echo "Hostname"
+
+hostname
+
+sleep 2
+
+echo "$(date)"
+
+date
+
+sleep 2
+
+echo "Username"
+
+whoami
+
+sleep 2
+
+echo "disk memory"
+
+df -h
+
